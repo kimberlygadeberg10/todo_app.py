@@ -1,0 +1,33 @@
+# To-Do List Application
+
+## Project Overview
+This is a simple command-line To-Do List application built in Python.  
+The program allows users to manage their tasks by adding, viewing, and removing tasks in a clean and interactive way.  
+
+It was developed as part of the SE Foundations Module Project.
+
+---
+
+## Features
+- **View Tasks:** Displays all current tasks in a numbered list.  
+- **Add Tasks:** Allows users to add new tasks to the list.  
+- **Remove Tasks:** Allows users to delete tasks by selecting the task number.  
+- **Error Handling:** Handles invalid input gracefully and alerts the user if a task number does not exist.  
+- **Clean CLI Interface:** Menu-driven command-line interface with clear instructions.  
+
+---
+
+## How It Works
+- Tasks are stored in a Python list while the program is running.  
+- Users interact with the program via a menu displayed in the terminal.  
+- The program uses functions (`view_tasks()`, `add_task()`, `remove_task()`) to organize code and maintain clarity.  
+- Input validation and `try / except / else / finally` blocks are used to prevent crashes and handle errors.  
+
+---
+
+## Getting Started
+
+1. Clone the repository:
+
+```bash
+git clone <your-repo-url>
