@@ -46,7 +46,23 @@ while True:
         print("Task added succeddfully!")
 
     elif choice == "3":
-        print("Removing a task...")
+       # Check if there are tasks to remove
+       if len(tasks) == 0:
+           print("No yasks to remove.")
+           
+       else:
+           print("\nYour tasks:")
+           
+           # Display all tasks with numbers
+           for index, task in enumerate(tasks, start=1):
+               print(f"{index}. {tasks}")
+               
+               # Ask the user which task to remove
+               task_number = int(input("Enter the nuumber of the task to remove: "))
+               
+               # Remove the selected task
+               removed_task = tasks.pop(task_number - 1)
+               print(f"Task '{removed_task}' removed.")
 
     elif choice == "4":
         print("Goodbye!")
