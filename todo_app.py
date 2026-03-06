@@ -37,7 +37,13 @@ while True:
                 print(f"{index}. {task}")
 
     elif choice == "2":
-        print("Adding a task...")
+        # Ask the user to enter a task
+        task = input("Enter a new task:")
+        
+        # Add the task to the list
+        tasks.append(task)
+        
+        print("Task added succeddfully!")
 
     elif choice == "3":
         print("Removing a task...")
