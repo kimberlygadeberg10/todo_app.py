@@ -26,7 +26,15 @@ while True:
     choice = input("Choose an option (1-4): ")
 
     if choice == "1":
-        print("Viewing tasks...")
+        print("\nYour Task:")
+        
+        # Check if the task list is empty
+        if len(tasks) == 0:
+            print("No tasks yet.")
+        else:
+            # Loop through tasks and display them with numbers
+            for index, task in enumerate(tasks, start=1):
+                print(f"{index}. {task}")
 
     elif choice == "2":
         print("Adding a task...")
